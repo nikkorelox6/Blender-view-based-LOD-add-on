@@ -55,6 +55,12 @@ No packaged release yet. Installation steps will be added when there is one.
 - Hidden originals stay in the .blend file and still use system memory.
 - Planned to be skipped at first: armature and shape-key meshes, particles, hair and linked library data. The optimizer will also skip transparent and volumetric materials.
 
+## Sample Image
+- Before the Decimate Addon
+<img width="1919" height="1034" alt="image" src="https://github.com/user-attachments/assets/b095492f-74ff-4285-b8e5-f01d743cac42" />
+- After the Decimate Addon
+<img width="1919" height="1034" alt="image" src="https://github.com/user-attachments/assets/cb424be3-ffe0-45fb-a9fb-8d60dd4a6b1c" />
+
 ## License
 
 To be decided. NVIDIA’s nvdiffrast and nvdiffmodeling have their own license terms, which apply separately. No NVIDIA code is bundled.
