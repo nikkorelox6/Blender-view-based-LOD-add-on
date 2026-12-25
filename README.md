@@ -56,10 +56,13 @@ No packaged release yet. Installation steps will be added when there is one.
 - Planned to be skipped at first: armature and shape-key meshes, particles, hair and linked library data. The optimizer will also skip transparent and volumetric materials.
 
 ## Sample Image
+
 - Before the Decimate Addon
 <img width="1919" height="1034" alt="image" src="https://github.com/user-attachments/assets/b095492f-74ff-4285-b8e5-f01d743cac42" />
-- After the Decimate Addon
+- After the Decimate Addon (Stock Settings, Aggressive LODs)
 <img width="1919" height="1034" alt="image" src="https://github.com/user-attachments/assets/cb424be3-ffe0-45fb-a9fb-8d60dd4a6b1c" />
+- After the Decimate Addon (Modified Settings, used 0.50 Ratio for LOD1 to LOD3)
+<img width="1919" height="1032" alt="image" src="https://github.com/user-attachments/assets/26ba7a9f-c048-402e-9e70-8945a3d719e4" />
 
 ## License
 
